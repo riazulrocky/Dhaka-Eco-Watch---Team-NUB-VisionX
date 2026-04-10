@@ -1,0 +1,102 @@
+[
+  {
+    "id": "farmgate",
+    "name": "Farmgate",
+    "latitude": 23.7589,
+    "longitude": 90.3896,
+    "aqi": 182,
+    "waterRisk": "high",
+    "wasteLevel": "medium",
+    "note": "High traffic congestion and periodic roadside flooding after heavy rain."
+  },
+  {
+    "id": "dhanmondi",
+    "name": "Dhanmondi",
+    "latitude": 23.7461,
+    "longitude": 90.3742,
+    "aqi": 126,
+    "waterRisk": "medium",
+    "wasteLevel": "medium",
+    "note": "Mixed residential-commercial zone with moderate drainage pressure."
+  },
+  {
+    "id": "mirpur",
+    "name": "Mirpur",
+    "latitude": 23.8223,
+    "longitude": 90.3654,
+    "aqi": 168,
+    "waterRisk": "high",
+    "wasteLevel": "high",
+    "note": "Dense population and known waste accumulation near secondary roads."
+  },
+  {
+    "id": "uttara",
+    "name": "Uttara",
+    "latitude": 23.8759,
+    "longitude": 90.3795,
+    "aqi": 94,
+    "waterRisk": "low",
+    "wasteLevel": "low",
+    "note": "Relatively better road ventilation and lower observed waste burden."
+  },
+  {
+    "id": "gulshan",
+    "name": "Gulshan",
+    "latitude": 23.7925,
+    "longitude": 90.4078,
+    "aqi": 108,
+    "waterRisk": "low",
+    "wasteLevel": "low",
+    "note": "Better managed urban block with occasional localized pollution spikes."
+  },
+  {
+    "id": "motijheel",
+    "name": "Motijheel",
+    "latitude": 23.7328,
+    "longitude": 90.4173,
+    "aqi": 176,
+    "waterRisk": "medium",
+    "wasteLevel": "high",
+    "note": "Commercial center with heavy weekday traffic and drainage stress."
+  },
+  {
+    "id": "mohammadpur",
+    "name": "Mohammadpur",
+    "latitude": 23.7639,
+    "longitude": 90.3589,
+    "aqi": 149,
+    "waterRisk": "medium",
+    "wasteLevel": "medium",
+    "note": "Canals and low-lying roads contribute to periodic stagnation."
+  },
+  {
+    "id": "jatrabari",
+    "name": "Jatrabari",
+    "latitude": 23.7104,
+    "longitude": 90.4305,
+    "aqi": 194,
+    "waterRisk": "high",
+    "wasteLevel": "high",
+    "note": "Frequent congestion with high roadside emissions and flood exposure."
+  },
+  {
+    "id": "badda",
+    "name": "Badda",
+    "latitude": 23.7808,
+    "longitude": 90.4259,
+    "aqi": 157,
+    "waterRisk": "high",
+    "wasteLevel": "medium",
+    "note": "Rapid construction areas with recurring drainage bottlenecks."
+  },
+  {
+    "id": "rampura",
+    "name": "Rampura",
+    "latitude": 23.7682,
+    "longitude": 90.4289,
+    "aqi": 138,
+    "waterRisk": "medium",
+    "wasteLevel": "medium",
+    "note": "Moderate pollution with occasional waste build-up near channels."
+  }
+]
